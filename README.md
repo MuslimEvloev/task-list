@@ -1,8 +1,35 @@
-# React + Vite
+# 📝 Task List
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+[🌐 Посмотреть демо](https://task-list-two-wine.vercel.app/)
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🧠 О проекте
+
+**Task List** — интерактивное приложение на **React**, позволяющее создавать, редактировать и удалять задачи.  
+Проект демонстрирует работу с компонентами, состоянием и событиями React.
+
+---
+
+## 🧩 Используемые технологии
+| Технология | Роль |
+|-------------|------|
+| ⚛️ React | построение интерфейса через компоненты |
+| 🧱 HTML5 | структура компонентов |
+| 🎨 CSS3 / SCSS | стилизация интерфейса |
+| ⚙️ JavaScript | логика приложения и управление состоянием |
+| 🌐 Vite | сборка и разработка проекта |
+
+---
+
+## 🎯 Основной функционал
+- Добавление новых задач  
+- Редактирование существующих задач  
+- Удаление задач  
+- Работа с локальным состоянием и React Hooks  
+
+---
+
+## 👨‍💻 Автор
+**Муслим Евлоев**  
+Frontend-разработчик
